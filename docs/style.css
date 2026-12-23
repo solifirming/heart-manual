@@ -24,7 +24,7 @@ header::after{content:'';position:absolute;bottom:0;inset-inline:var(--gutter);b
 main{min-height:76vh}
 .hero{min-height:min(calc(100svh - 96px),880px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);grid-template-rows:minmax(0,1fr) auto minmax(0,1fr) auto;column-gap:var(--space-xl);row-gap:0;align-items:center;padding-block:var(--space-xl) var(--space-lg);position:relative}
 .hero h1{grid-column:1;grid-row:1;align-self:end;font-size:clamp(2.75rem,5.6vw,5.25rem);line-height:1.2;max-width:none;position:relative;z-index:2}
-.intro-copy{grid-column:1;grid-row:2;position:relative;z-index:2;padding-block:var(--space-lg) var(--space-xl)}
+.intro-copy{grid-column:1;grid-row:2;position:relative;z-index:2;padding-block:var(--space-lg) var(--space-md)}
 .hero-desc{max-width:23em;font-size:var(--text-lead);color:var(--color-muted);line-height:1.95;text-wrap:pretty}
 .hero-action{margin-top:var(--space-xl);display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-lg)}
 .heart-visual{grid-column:2;grid-row:1/4;margin:0;min-width:0;align-self:stretch;display:flex;align-items:center}
@@ -103,7 +103,7 @@ footer{display:flex;justify-content:space-between;gap:var(--space-lg);padding-bl
 @media(max-width:60rem){
  :root{--gutter:32px}
  .brand-en{display:none}
- .hero{gap:var(--space-xl)}
+ .hero{column-gap:var(--space-lg)}
  .hero-action{align-items:flex-start}
  .options{grid-template-columns:minmax(0,1fr)}
 }

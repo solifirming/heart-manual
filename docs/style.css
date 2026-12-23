@@ -63,8 +63,8 @@ footer{display:flex;justify-content:space-between;gap:var(--space-lg);padding-bl
 .question-card h1{font-family:var(--font-body);font-size:clamp(1.75rem,3.2vw,2.625rem);font-weight:500;line-height:1.5;max-width:23ch}
 .question-card>p{margin-top:var(--space-lg)}
 .muted{color:var(--color-muted)}
-.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-sm);margin-top:var(--space-lg)}
-.option{display:grid;grid-template-columns:32px minmax(0,1fr) 24px;gap:var(--space-md);align-items:center;width:100%;min-height:76px;padding:var(--space-md) var(--space-lg);background:var(--color-paper-2);color:var(--color-ink);border-color:var(--color-muted);text-align:left;line-height:1.7}
+.options{display:grid;gap:var(--space-sm);margin-top:var(--space-lg)}
+.option{display:grid;grid-template-columns:32px minmax(0,1fr) 24px;gap:var(--space-md);align-items:center;width:100%;min-height:64px;padding:var(--space-md) var(--space-lg);background:var(--color-paper-2);color:var(--color-ink);border-color:var(--color-muted);text-align:left;line-height:1.7}
 .option:hover{background:var(--color-paper-3)}
 .option.selected{background:var(--color-paper-3);border-color:var(--color-accent)}
 .option-letter{color:var(--color-muted);font-variant-numeric:tabular-nums}
@@ -105,7 +105,6 @@ footer{display:flex;justify-content:space-between;gap:var(--space-lg);padding-bl
  .brand-en{display:none}
  .hero{column-gap:var(--space-lg)}
  .hero-action{align-items:flex-start}
- .options{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:40rem){
  :root{--gutter:24px;--gap-columns:24px}
@@ -140,7 +139,6 @@ footer{display:flex;justify-content:space-between;gap:var(--space-lg);padding-bl
  .quiz-top>span{max-width:18em;text-wrap:balance;text-align:right;font-size:var(--text-xs)}
  .question-card{padding-top:var(--space-xl)}
  .question-card h1{font-size:1.75rem}
- .options{grid-template-columns:minmax(0,1fr)}
  .option{grid-template-columns:24px minmax(0,1fr) 20px;gap:var(--space-sm);padding:var(--space-md)}
  .quiz-nav{margin-top:var(--space-lg)}
  .quiz-nav button{padding-inline:var(--space-md)}

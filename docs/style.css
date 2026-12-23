@@ -232,3 +232,14 @@ footer{display:flex;justify-content:space-between;gap:var(--space-lg);padding-bl
  .report-number{width:40px;height:40px;border-radius:13px}
  .advice-box{padding:var(--space-2xl) var(--space-lg) var(--space-lg)}
 }
+
+/* 背景音乐开关 */
+.bgm-toggle{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 14px 0 12px;background:rgba(255,255,255,.8);border-color:var(--color-rule);color:var(--color-muted);font-size:12px;white-space:nowrap}
+.bgm-toggle:hover{border-color:var(--color-accent);color:var(--color-accent)}
+.bgm-toggle.on{color:var(--color-accent);border-color:#f7a9bd}
+.eq{display:inline-flex;align-items:flex-end;gap:2px;height:14px}
+.eq i{display:block;width:3px;height:4px;border-radius:2px;background:currentColor}
+.bgm-toggle.on .eq i{animation:eq .9s ease-in-out infinite}
+.bgm-toggle.on .eq i:nth-child(2){animation-delay:-.3s}.bgm-toggle.on .eq i:nth-child(3){animation-delay:-.6s}
+@keyframes eq{0%,100%{height:4px}50%{height:14px}}
+@media(max-width:40rem){.bgm-label{display:none}.bgm-toggle{padding:0 11px}}

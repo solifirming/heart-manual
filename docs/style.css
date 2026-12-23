@@ -38,7 +38,7 @@ main{min-height:76vh}
 .secondary:hover:not(:disabled){background:var(--color-paper-3)}
 .time{font-size:var(--text-sm);color:var(--color-muted);display:flex;flex-direction:column;line-height:1.65}
 .hero-meta{display:flex;flex-wrap:wrap;gap:var(--space-lg);margin-top:var(--space-lg);color:var(--color-muted);font-size:var(--text-sm)}
-.discover{position:relative;margin-inline:calc(50% - 50vw);padding:var(--space-3xl) max(var(--gutter),calc((100vw - var(--container)) / 2 + var(--gutter)));background:var(--color-sheet);color:var(--color-sheet-ink)}
+.discover{position:relative;margin-inline:calc(-1 * var(--gutter));padding:var(--space-3xl) var(--gutter);box-shadow:0 0 0 100vmax var(--color-sheet);clip-path:inset(0 -100vmax);background:var(--color-sheet);color:var(--color-sheet-ink)}
 .section-heading{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:var(--gap-columns);align-items:end;margin-bottom:var(--space-2xl)}
 .section-heading h2{font-size:clamp(2.25rem,4.5vw,4rem);max-width:6em;line-height:1.35}
 .section-heading p{color:var(--color-sheet-muted);line-height:2}

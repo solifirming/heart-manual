@@ -1,18 +1,19 @@
 :root {
- color-scheme: dark;
- --color-paper:#0c1220; --color-paper-2:#141e30; --color-paper-3:#1b2c3b;
- --color-ink:#edf4ff; --color-ink-2:#d5dfed; --color-muted:#a6b5cd; --color-rule:#2a3850;
- --color-accent:#80efcf; --color-accent-ink:#0c1220; --color-focus:#80efcf;
- --color-sheet:#f0f0e6; --color-sheet-ink:#152c32; --color-sheet-muted:#485e60; --color-sheet-rule:#c6d0c7; --color-sheet-accent:#275e54;
- --mask-solid:#000; --mask-clear:transparent;
- --color-error:#ffb4a8; --color-success:#80efcf;
- --font-display:'Smiley Sans','Microsoft YaHei',sans-serif;
- --font-body:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;
- --display-weight:400; --tracking-display:0;
- --space-3xs:2px; --space-2xs:4px; --space-xs:8px; --space-sm:12px; --space-md:16px; --space-lg:24px; --space-xl:40px; --space-2xl:64px; --space-3xl:96px; --space-4xl:144px;
- --text-xs:.8125rem; --text-sm:.875rem; --text-md:1rem; --text-lg:1.25rem;
- --text-display:clamp(3rem,6vw,5.5rem); --text-section:clamp(2rem,4vw,3.5rem); --text-title:clamp(1.25rem,2vw,1.625rem); --text-lead:clamp(1.0625rem,1.5vw,1.25rem);
- --container:1280px; --gutter:48px; --gap-columns:40px; --section-gap:144px; --section-gap-s:120px;
- --radius-card:4px; --radius-control:4px; --radius-pill:999px;
- --dur-micro:120ms; --dur-short:220ms; --ease-out:cubic-bezier(.16,1,.3,1); --z-toast:500;
+ color-scheme: light;
+ --color-paper:#fff5f8; --color-card:#ffffff;
+ --color-ink:#3a2230; --color-ink-2:#5c4050; --color-muted:#8f7181; --color-rule:#f3d9e2;
+ --color-accent:#ec4d77; --color-accent-deep:#c22e63; --color-soft:#ffe3ec; --color-soft-2:#fbd0dd; --color-focus:#ec4d77;
+ --grad-love:linear-gradient(135deg,#ff8fab 0%,#ec4d77 55%,#c22e63 100%);
+ --font-display:'LXGW WenKai GB Screen','LXGW WenKai Screen','STKaiti','KaiTi',serif;
+ --font-body:'LXGW WenKai GB Screen','LXGW WenKai Screen',-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;
+ --font-ui:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;
+ --display-weight:400; --tracking-display:.02em;
+ --space-3xs:2px; --space-2xs:4px; --space-xs:8px; --space-sm:12px; --space-md:16px; --space-lg:24px; --space-xl:40px; --space-2xl:64px; --space-3xl:96px;
+ --text-xs:.8125rem; --text-sm:.9375rem; --text-md:1.0625rem; --text-lg:1.3125rem;
+ --text-display:clamp(3rem,6vw,5.5rem); --text-section:clamp(2rem,4vw,3.25rem); --text-title:clamp(1.25rem,2vw,1.625rem); --text-lead:clamp(1.125rem,1.5vw,1.3125rem);
+ --container:1160px; --gutter:40px; --gap-columns:24px;
+ --radius-control:999px;
+ --shadow-card:0 1px 2px rgba(194,46,99,.05),0 14px 34px -16px rgba(194,46,99,.28);
+ --shadow-lift:0 2px 6px rgba(194,46,99,.06),0 28px 60px -24px rgba(194,46,99,.42);
+ --dur-micro:150ms; --dur-short:260ms; --ease-out:cubic-bezier(.16,1,.3,1); --ease-spring:cubic-bezier(.34,1.56,.64,1); --z-toast:500;
 }

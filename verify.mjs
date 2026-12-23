@@ -20,7 +20,7 @@ let stored=null,handler,confirmValue=false,clipboardFails=false;
 const app={innerHTML:'',addEventListener:(_,fn)=>handler=fn,querySelector:()=>({focus(){}})};
 const status={textContent:'',classList:{add(){},remove(){}}};
 const other={focus(){},scrollIntoView(){},addEventListener(){}};
-function launch(){vm.runInNewContext(source,{questions,dimensions,calculate,document:{querySelector:s=>s==='#app'?app:s==='#toast'?status:other},localStorage:{getItem:()=>stored,setItem:(_,v)=>stored=v},window:{scrollTo(){},confirm:()=>confirmValue},navigator:{clipboard:{writeText:async()=>{if(clipboardFails)throw Error();}}},setTimeout:()=>1,clearTimeout(){}});}
+function launch(){vm.runInNewContext(source,{questions,types,dimensions,calculate,document:{querySelector:s=>s==='#app'?app:s==='#toast'?status:other},localStorage:{getItem:()=>stored,setItem:(_,v)=>stored=v},window:{scrollTo(){},confirm:()=>confirmValue},navigator:{clipboard:{writeText:async()=>{if(clipboardFails)throw Error();}}},setTimeout:()=>1,clearTimeout(){}});}
 const click=async(action,answer)=>handler({target:{closest:s=>s==='[data-answer]'?(answer===undefined?null:{dataset:{answer:String(answer)}}):(s==='[data-action]'?{dataset:{action}}:null)}});
 launch();assert.match(app.innerHTML,/你在爱里/);await click('start');assert.match(app.innerHTML,/data-action="next" disabled/);
 await click('next');assert.equal(JSON.parse(stored).index,0);
